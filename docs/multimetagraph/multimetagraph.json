@@ -109398,6 +109398,7 @@
    "privacy_hit_count": 0,
    "privacy_hits": [],
    "register_counts_match": true,
+   "spine_withdrawn_ids_missing_from_register": [],
    "structural_issue_count": 0,
    "structural_issues": [],
    "withdrawn_claims_loaded": 40
