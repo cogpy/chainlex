@@ -1,0 +1,19 @@
+{
+  "schema": "mmg.manifest.v1",
+  "canonical": "cogpy/ad-res-j7",
+  "path": "docs/multimetagraph",
+  "note": "Verify a copy with scripts/sync_multimetagraph.py --check",
+  "files": {
+    "README.md": "c0770ccf4c511d7ce9fbb2f56cb603b94717f11ab55b07f6fd9ae373c0f818eb",
+    "VIEWS.md": "928434388bbdc2648484ff9fe1eabda89fa87eea1777808ee046f4eff7826a96",
+    "hyperedges.csv": "15e85b1a7ef2a0efd8e22e5d5bfeae5ef29653e0f9f6d4e30a5b048097388e47",
+    "multimetagraph.json": "560582e6adabf654df1003cde907b0a9399ff560ba6eba947c8bb7c6f9a65463",
+    "multimetagraph.scm": "47d65b03e51a6f720b89c92f418910ae1e2d71b792908a5cfefb886c38d1eadf",
+    "schema.json": "f8281f648776b521c0b7648cb153e1c96eb64c65d67123284129cfeae7dcaeff",
+    "spine/cases.json": "4686c01ebbbf31517f4ab9896ef4cb40535d4cbd07739797640a7977bcb5bb98",
+    "spine/law.json": "277b399393b1b96a53b855b827f5665ce4cdef806726e759c593237bf5a57349",
+    "spine/shared.json": "e99b80ed02e4e8c0dd96dcc002709139ba94337768a6d7d2ccd0b963ed905d27",
+    "spine/standards_workflows.json": "861af55e7efcb44e790d25e2447a52b96bfe5fda4617bb2dce00e00ae9901fb9",
+    "validation.json": "402bbcd9fc49d91273403eb69fa6750e49e07c504613e1e0526455a365930f05"
+  }
+}
