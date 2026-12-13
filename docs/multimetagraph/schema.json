@@ -1,0 +1,367 @@
+{
+  "schema": "mmg.v1",
+  "layers": [
+    {
+      "id": "L0_meta",
+      "label": "Types and layers"
+    },
+    {
+      "id": "L1_lex",
+      "label": "Bodies of law, provisions, authorities, duties"
+    },
+    {
+      "id": "L2_forum",
+      "label": "Courts and other forums"
+    },
+    {
+      "id": "L3_matter",
+      "label": "Cases and proceedings (metavertices)"
+    },
+    {
+      "id": "L4_instrument",
+      "label": "Orders, documents, annexures"
+    },
+    {
+      "id": "L5_burden",
+      "label": "Proof standards"
+    },
+    {
+      "id": "L6_workflow",
+      "label": "Uniform-rule workflows and states"
+    },
+    {
+      "id": "L7_offence",
+      "label": "Offence classes and elements"
+    },
+    {
+      "id": "L8_agent",
+      "label": "Persons, organisations, judicial officers"
+    },
+    {
+      "id": "L9_fact",
+      "label": "Events, propositions, convergence sets, requirements"
+    },
+    {
+      "id": "L10_guard",
+      "label": "Withdrawn claims and other guards"
+    }
+  ],
+  "node_types": {
+    "Account": "L8_agent",
+    "Agent": "L8_agent",
+    "Annexure": "L4_instrument",
+    "Authority": "L1_lex",
+    "BodyOfLaw": "L1_lex",
+    "Case": "L3_matter",
+    "ConvergenceSet": "L9_fact",
+    "Document": "L4_instrument",
+    "Domain": "L8_agent",
+    "Duty": "L1_lex",
+    "Element": "L7_offence",
+    "Event": "L9_fact",
+    "Forum": "L2_forum",
+    "JudicialOfficer": "L8_agent",
+    "Layer": "L0_meta",
+    "Mailbox": "L8_agent",
+    "OffenceClass": "L7_offence",
+    "Order": "L4_instrument",
+    "Organization": "L8_agent",
+    "Person": "L8_agent",
+    "Platform": "L8_agent",
+    "Proceeding": "L3_matter",
+    "ProofStandard": "L5_burden",
+    "Proposition": "L9_fact",
+    "Provision": "L1_lex",
+    "RegulatorBody": "L8_agent",
+    "Requirement": "L9_fact",
+    "Trust": "L8_agent",
+    "Type": "L0_meta",
+    "WithdrawnClaim": "L10_guard",
+    "Workflow": "L6_workflow",
+    "WorkflowState": "L6_workflow"
+  },
+  "edge_kinds": {
+    "HEARD_IN": {
+      "diffuses": true,
+      "meta": false,
+      "description": "case is heard in a forum"
+    },
+    "CONTAINS": {
+      "diffuses": true,
+      "meta": false,
+      "description": "metavertex containment: case > proceeding > order or document"
+    },
+    "PARTY": {
+      "diffuses": true,
+      "meta": false,
+      "description": "agents with their party roles in a case"
+    },
+    "CASE_ROLES": {
+      "diffuses": true,
+      "meta": false,
+      "description": "multiset: every role each agent plays in a case (party roles and named maker of documents)"
+    },
+    "DECIDED_BY": {
+      "diffuses": true,
+      "meta": false,
+      "description": "order and judicial officer"
+    },
+    "MADE_IN_NAME_OF": {
+      "diffuses": true,
+      "meta": false,
+      "description": "document and the agent in whose name it is made (identity wording)"
+    },
+    "COMMISSIONED_BY": {
+      "diffuses": true,
+      "meta": false,
+      "description": "affidavit and commissioner of oaths"
+    },
+    "GOVERNED_BY": {
+      "diffuses": true,
+      "meta": false,
+      "description": "proceeding, order or proposition and a provision"
+    },
+    "PART_OF_LAW": {
+      "diffuses": true,
+      "meta": false,
+      "description": "provision belongs to a body of law"
+    },
+    "AUTHORITY_FOR": {
+      "diffuses": true,
+      "meta": false,
+      "description": "authority supports a standard or duty"
+    },
+    "BURDEN": {
+      "diffuses": true,
+      "meta": false,
+      "description": "proceeding is decided on a proof standard"
+    },
+    "INSTANCE_OF": {
+      "diffuses": true,
+      "meta": false,
+      "description": "proceeding instantiates a workflow, in a state"
+    },
+    "WF_TRANSITION": {
+      "diffuses": false,
+      "meta": false,
+      "description": "workflow state transition (structure of the workflow, not evidence)"
+    },
+    "ELEMENT_OF": {
+      "diffuses": true,
+      "meta": false,
+      "description": "offence element belongs to a class"
+    },
+    "CLASS_LAW": {
+      "diffuses": true,
+      "meta": false,
+      "description": "offence class rests on a body of law"
+    },
+    "CLASS_FORUM": {
+      "diffuses": true,
+      "meta": false,
+      "description": "offence class routes to a forum"
+    },
+    "ELEMENT_STANDARD": {
+      "diffuses": true,
+      "meta": false,
+      "description": "element must be proved to a standard"
+    },
+    "BEARS_ON": {
+      "diffuses": true,
+      "meta": false,
+      "description": "event bears on an offence element (offence register)"
+    },
+    "EVIDENCED_BY": {
+      "diffuses": true,
+      "meta": false,
+      "description": "event is evidenced by annexures"
+    },
+    "INVOLVES": {
+      "diffuses": true,
+      "meta": false,
+      "description": "event involves an agent (crosswalk entity index)"
+    },
+    "CONVERGENCE": {
+      "diffuses": true,
+      "meta": false,
+      "description": "event belongs to a convergence set"
+    },
+    "SAME_INSTRUMENT": {
+      "diffuses": true,
+      "meta": false,
+      "description": "annexure is the same instrument as a court-record node"
+    },
+    "IN_ISSUE": {
+      "diffuses": true,
+      "meta": false,
+      "description": "multiset of cases in which a proposition is in issue"
+    },
+    "RECORD": {
+      "diffuses": true,
+      "meta": false,
+      "description": "court record or primary record speaks to a proposition, with polarity"
+    },
+    "ASSERTS": {
+      "diffuses": true,
+      "meta": false,
+      "description": "a document asserts or denies a proposition, with polarity"
+    },
+    "RELIES_ON": {
+      "diffuses": true,
+      "meta": false,
+      "description": "document relies on an order or another document"
+    },
+    "REQUIRES": {
+      "diffuses": true,
+      "meta": false,
+      "description": "requirement arises in a proceeding from a source document"
+    },
+    "ADDRESSED_BY": {
+      "diffuses": true,
+      "meta": false,
+      "description": "requirement and the document said to answer it (overlay)"
+    },
+    "CANDIDATE_LINK": {
+      "diffuses": false,
+      "meta": false,
+      "description": "proposition and event share a key; a pointer, not a finding"
+    },
+    "IDENTITY": {
+      "diffuses": false,
+      "meta": false,
+      "description": "alias group bound to one canonical agent"
+    },
+    "REFUSED_BINDING": {
+      "diffuses": false,
+      "meta": false,
+      "description": "binding refused: identity not established"
+    },
+    "DISTINCT": {
+      "diffuses": false,
+      "meta": false,
+      "description": "pair that must never be conflated"
+    },
+    "VETO": {
+      "diffuses": false,
+      "meta": false,
+      "description": "withdrawn claim matches a node"
+    },
+    "CONTRADICTS": {
+      "diffuses": false,
+      "meta": true,
+      "description": "meta: a record edge and an assertion edge of opposite polarity"
+    },
+    "TENSION": {
+      "diffuses": false,
+      "meta": true,
+      "description": "meta: two edges of opposite polarity where scope or conduct may reconcile them"
+    },
+    "BURDEN_SPECTRUM": {
+      "diffuses": false,
+      "meta": true,
+      "description": "meta: the burden edges that apply to one proposition across cases"
+    },
+    "VETOES": {
+      "diffuses": false,
+      "meta": true,
+      "description": "meta: a withdrawn claim vetoes an edge"
+    }
+  },
+  "member_format": "[member_id, role]; a member may repeat with different roles (multiset); meta-edges take edge ids as members",
+  "polarity": {
+    "+": "asserts",
+    "-": "denies",
+    "~": "characterises without yes or no"
+  },
+  "veto_precedence": [
+    {
+      "order": 1,
+      "rule": "withdrawn_claims_guard",
+      "effect": "Match every node against the withdrawn-claims register; matched nodes get VETO edges and leave the diffusion; withdrawn framings are answered by the record."
+    },
+    {
+      "order": 2,
+      "rule": "entity_binding",
+      "effect": "Bind aliases to one canonical agent (IDENTITY); refuse bindings where identity is not established; never conflate DISTINCT pairs."
+    },
+    {
+      "order": 3,
+      "rule": "identity_wording",
+      "effect": "Documents in Peter Faucitt's name are 'made in the Applicant's name' (MADE_IN_NAME_OF), never his personal act."
+    },
+    {
+      "order": 4,
+      "rule": "witness_independence",
+      "effect": "Only record, sworn and unsworn primary sources count as independent; derived outputs carry lineage only."
+    },
+    {
+      "order": 5,
+      "rule": "privacy_gate",
+      "effect": "Core output carries no overlay data and no e-mail addresses, phone or ID numbers (mailbox nodes excepted)."
+    },
+    {
+      "order": 6,
+      "rule": "missing_is_not_zero",
+      "effect": "Absences are recorded as 'not found in <source>, searched by <method>'; no inference of absence."
+    }
+  ],
+  "priors": {
+    "event_firmness": {
+      "firm": 1.0,
+      "qualified": 0.6,
+      "open": 0.2
+    },
+    "source_kind": {
+      "record": 1.0,
+      "sworn": 0.8,
+      "unsworn": 0.6,
+      "draft": 0.3,
+      "derived": 0.0
+    },
+    "proposition_element_requirement": 0.5,
+    "other": 0.0
+  },
+  "diffusion": "x = (1 - a) x0 + a * mean over incident structural edges of the multiplicity-weighted member mean; a = 0.5; tol 1e-10",
+  "presets": [
+    {
+      "id": "V1",
+      "name": "Case dossiers",
+      "definition": "Case metavertex expanded: parties, proceedings, workflow states, standards, orders and documents."
+    },
+    {
+      "id": "V2",
+      "name": "Cross-case propositions",
+      "definition": "IN_ISSUE edges with more than one case: record, assertions, contradictions, withdrawn framings, candidate events."
+    },
+    {
+      "id": "V3",
+      "name": "Burden spectrum",
+      "definition": "Nodes whose proceedings carry different proof standards (BURDEN_SPECTRUM)."
+    },
+    {
+      "id": "V4",
+      "name": "Workflow board",
+      "definition": "INSTANCE_OF edges with the next WF_TRANSITION from the current state."
+    },
+    {
+      "id": "V5",
+      "name": "Offence register and the civil matters",
+      "definition": "Offence classes by case, through events evidenced by court-record annexures."
+    },
+    {
+      "id": "V6",
+      "name": "Role multisets",
+      "definition": "CASE_ROLES multiplicities per agent and case."
+    },
+    {
+      "id": "V7",
+      "name": "Guards",
+      "definition": "Veto hits, alias bindings, same-instrument bindings."
+    },
+    {
+      "id": "V8",
+      "name": "Enriched scores",
+      "definition": "Highest diffusion scores by node type."
+    }
+  ]
+}
