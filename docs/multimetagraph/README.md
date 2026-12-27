@@ -1,6 +1,6 @@
 # Cross-case multimetagraph (mmg.v1)
 
-One typed graph across every proceeding in the Faucitt matters. It links the existing criminal offence register (14 classes, 106 elements, 184 events, 734 annexures) to the civil, family, protection-order, appellate and regulatory matters through shared hyperedges. Every node is then enriched with what those shared edges carry: the cases it is in issue in, the proceedings and proof standards that apply there, the workflow state, and contradictions with the record.
+One typed graph across every proceeding in the Faucitt matters. It links the existing criminal offence register (14 classes, 106 elements, 184 events, 803 annexures) to the civil, family, protection-order, appellate and regulatory matters through shared hyperedges. Every node is then enriched with what those shared edges carry: the cases it is in issue in, the proceedings and proof standards that apply there, the workflow state, and contradictions with the record.
 
 Nothing here is a finding that any person committed an offence. A candidate link is a pointer to read both records. An absence means "not found in the searched sources", nothing more. The law and rule summaries are navigation aids marked `verify: counsel`, not statements of law.
 
@@ -20,13 +20,13 @@ Built by `scripts/build_multimetagraph.py` from the spine in `spine/` and four s
 | L1 lex | BodyOfLaw (26), Provision (30), Authority (12), Duty (3) |
 | L2 forum | Forum (11): Gauteng Division Pretoria, Germiston Magistrates' Court, SCA, DPCI/NPA, SARS, CIPC, Information Regulator, FIC, professional body, Master |
 | L3 matter | Case (11), Proceeding (18) |
-| L4 instrument | Order (12), Document (25), Annexure (734) |
+| L4 instrument | Order (12), Document (25), Annexure (803) |
 | L5 burden | ProofStandard (11): beyond reasonable doubt, Fakie contempt, Plascon-Evans, balance of probabilities, prima facie (interim and PHA), reconsideration, Rule 7(1) authority, good cause, leave to appeal, forfeiture |
 | L6 workflow | Workflow (13) and WorkflowState (83): reconsideration, urgent, opposed motion, Rule 7(1), Rule 30, Rule 30A, exception and amendment, condonation, leave to appeal, PHA, divorce action, criminal, regulatory |
 | L7 offence | OffenceClass (14), Element (106) |
 | L8 agent | persons, organisations, judicial officers, accounts, platforms (from the crosswalk's canonical IDs) |
 | L9 fact | Event (184), Proposition (13), ConvergenceSet (8); Requirement in the private overlay |
-| L10 guard | WithdrawnClaim (40) |
+| L10 guard | WithdrawnClaim (41) |
 
 ## The eleven matters
 
@@ -51,7 +51,7 @@ Built by `scripts/build_multimetagraph.py` from the spine in `spine/` and four s
 
 ## How the cases are joined
 
-1. **Same instrument.** Eleven of the register's annexures are the court orders themselves (J1 = order of 19 Aug 2025, J10 = judgment of 26 Mar 2026, J13a = order of 26 May 2026, J15 = the Germiston Form 2, and so on). `SAME_INSTRUMENT` binds them by date and judge in the filename, so every register event citing one of them is also before that court.
+1. **Same instrument.** Eleven of the register's annexures are the court orders themselves (J1 = order of 19 Aug 2025, J10 = judgment of 26 Mar 2026, J13a = order of 26 May 2026, J15 = the Germiston Form 2, and so on). `SAME_INSTRUMENT` binds them by date and judge in the filename, so every register event citing one of them is also before that court. Since 25 Dec 2026 the same rule also binds annexure U37, the transcript of the hearing of 12 Aug 2026, to both orders made that day (13 bindings in all). A transcript is not the order: that binding only places the events that cite it before that court.
 2. **Propositions in issue.** Thirteen questions of fact arise in more than one proceeding. Each is one node with an `IN_ISSUE` edge naming its cases and proceedings, `RECORD` edges for what the record says and `ASSERTS` edges for each party's statement, all with polarity.
 3. **Shared agents.** `CASE_ROLES` gives each agent's role multiset per case (Ms Farrar: complainant and maker of five documents in Germiston, and confirmatory deponent in the urgent application).
 4. **Reliance.** `RELIES_ON` records which document relies on which order (the 7 Dec 2026 founding affidavit relies on both ex parte orders; the 2026-115880 founding affidavit relies on the 19 Aug 2025 order for the corporate applicants' authority).
