@@ -4,16 +4,16 @@
   "path": "docs/multimetagraph",
   "note": "Verify a copy with scripts/sync_multimetagraph.py --check",
   "files": {
-    "README.md": "74199f00f942d97da80b64d6b70fa9b69c8f38689af67096528fc89bcd914224",
-    "VIEWS.md": "64955d34416f548944f67a4bc56e8f53ecd283ed72ed99b7fe0592cb3dafd0b0",
-    "hyperedges.csv": "650e481d46b0b6f83e757b0ff2722be3eec55c6e8a8bbfbe7a96996fa5195613",
-    "multimetagraph.json": "ab4a6eb122accb002c1edddc8ef3932397de13ab6c36c6f0146cfc1219d4c03c",
-    "multimetagraph.scm": "3691328cf9e0610e7ad3f251e263f4754a8fe8568c108c3cd739c837da958a95",
+    "README.md": "1687be09e99bae1d1bd508b7fd94e8be0ea617c34d2a52616af276ccf5fcd161",
+    "VIEWS.md": "9f346717131cde8fafc01259cf2def949fa0b9950fdccd17eee51c625a74b818",
+    "hyperedges.csv": "1b118e213f3040b858c794a47a6c8136320f698248560ca53e992f328f092fd9",
+    "multimetagraph.json": "c6760cdf5dbc0c58cefaa0ca6511eba29eb29c4064ddc929396ad3728d5e90fa",
+    "multimetagraph.scm": "ef62c611100119d44278ea82521058b94f3351b38317cc9722ae94776ac507d2",
     "schema.json": "f8281f648776b521c0b7648cb153e1c96eb64c65d67123284129cfeae7dcaeff",
-    "spine/cases.json": "4686c01ebbbf31517f4ab9896ef4cb40535d4cbd07739797640a7977bcb5bb98",
+    "spine/cases.json": "896a269f8129ae0079f92c1a8ba112bd0feb86b16de52a26fc22e042e44eb6b3",
     "spine/law.json": "277b399393b1b96a53b855b827f5665ce4cdef806726e759c593237bf5a57349",
-    "spine/shared.json": "e99b80ed02e4e8c0dd96dcc002709139ba94337768a6d7d2ccd0b963ed905d27",
+    "spine/shared.json": "ab833b55fbe7dbe1fb0c04b77c2ba698f1103f8a35fb7b6b07717f44f8478169",
     "spine/standards_workflows.json": "861af55e7efcb44e790d25e2447a52b96bfe5fda4617bb2dce00e00ae9901fb9",
-    "validation.json": "e38d46cff20f35ce4a61030497fdfb6a9e6e71ab7d1a0a75414f921e7122f678"
+    "validation.json": "00e5bbb21403160ea8a2c34e7dc8107f3c00c8f45c59fa3fbfe654f971a940db"
   }
 }
